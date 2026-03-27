@@ -1,0 +1,6 @@
+numpy>=1.24.0
+transformers
+datasets
+torch
+accelerate
+sentence-transformers

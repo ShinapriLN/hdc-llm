@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Machine Learning / Model Weights (Prevents massive git pushes)
+*.pth
+*.pt
+*.bin
+*.model
+*.safetensors
+*.onnx
+*.h5
+*.pb
+
+# Native Build & CMake
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

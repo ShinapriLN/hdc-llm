@@ -1,0 +1,6 @@
+torch
+performer-pytorch
+transformers
+datasets
+sentence-transformers
+accelerate
